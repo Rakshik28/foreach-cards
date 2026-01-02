@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Cards</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 200px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .card button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Product List</h2>
+
+<div class="container" id="productContainer"></div>
+
+<script>
+    const products = [
+        { name: "Product 1", price: 100 },
+        { name: "Product 2", price: 200 },
+        { name: "Product 3", price: 300 },
+        { name: "Product 4", price: 400 },
+        { name: "Product 5", price: 500 },
+        { name: "Product 6", price: 600 },
+        { name: "Product 7", price: 700 },
+        { name: "Product 8", price: 800 },
+        { name: "Product 9", price: 900 },
+        { name: "Product 10", price: 1000 }
+    ];
+
+    const container = document.getElementById("productContainer");
+
+    products.forEach(product => {
+        container.innerHTML += `
+            <div class="card">
+                <h3>${product.name}</h3>
+                <p>Price: ₹${product.price}</p>
+                <button>Buy Now</button>
+            </div>
+        `;
+    });
+</script>
+
+</body>
+</html>
